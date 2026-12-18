@@ -1,2 +1,5 @@
 output.bin
 .ghc*
+*.hi
+*.o
+Main
